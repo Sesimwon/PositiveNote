@@ -15,7 +15,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
-<body>
+<body data-page="home">
 
   <!-- Navigation -->
   <header class="navbar">
@@ -27,16 +27,23 @@
       </a>
 
       <nav class="nav-links" aria-label="Main Navigation">
-        <a href="#features" data-ko="주요 기능" data-en="Features">주요 기능</a>
-        <a href="#security" data-ko="보안 · 동기화" data-en="Security & Sync">보안 · 동기화</a>
-        <a href="#download" data-ko="다운로드" data-en="Download">다운로드</a>
-        <a href="#faq" data-ko="자주 묻는 질문" data-en="FAQ">자주 묻는 질문</a>
-        <a href="privacy.html" data-ko="개인정보 처리방침" data-en="Privacy Policy">개인정보 처리방침</a>
+        <a href="#features" data-i18n="nav_features">주요 기능</a>
+        <a href="#security" data-i18n="nav_security">보안 · 동기화</a>
+        <a href="#download" data-i18n="nav_download">다운로드</a>
+        <a href="#faq" data-i18n="nav_faq">자주 묻는 질문</a>
+        <a href="privacy.html" data-i18n="nav_privacy">개인정보 처리방침</a>
       </nav>
 
       <div class="nav-actions">
-        <button id="langToggle" class="lang-btn" type="button">🌐 EN</button>
-        <a href="#download" class="btn btn-primary btn-sm" data-ko="무료 다운로드" data-en="Free Download">무료 다운로드</a>
+        <select class="lang-select lang-desktop" aria-label="Language">
+          <option value="ko">🌐 한국어</option>
+          <option value="en">🌐 English</option>
+          <option value="ja">🌐 日本語</option>
+          <option value="zh">🌐 简体中文</option>
+          <option value="es">🌐 Español</option>
+        </select>
+        <a href="#download" class="btn btn-primary btn-sm nav-dl-desktop" data-i18n="nav_cta_desktop">무료 다운로드</a>
+        <a href="#download" class="btn btn-primary btn-sm nav-dl-mobile" data-i18n="nav_cta_mobile">다운로드</a>
       </div>
     </div>
   </header>
@@ -47,34 +54,30 @@
       <div>
         <div class="hero-pill">
           <span class="dot"></span>
-          <span data-ko="Windows 10/11 &amp; Android 무료 배포 · 광고 없음" data-en="Free for Windows 10/11 &amp; Android · Zero Ads">Windows 10/11 &amp; Android 무료 배포 · 광고 없음</span>
+          <span data-i18n="hero_pill">Windows 10/11 &amp; Android 무료 배포 · 광고 없음</span>
         </div>
 
-        <h1 data-html="true"
-            data-ko="깃털처럼 가벼운<br /><span class='highlight'>암호화 스티키 노트</span>"
-            data-en="Featherlight, <span class='highlight'>Encrypted</span><br />Sticky Notes">
+        <h1 data-i18n="hero_h1" data-html="true">
           깃털처럼 가벼운<br /><span class="highlight">암호화 스티키 노트</span>
         </h1>
 
-        <p class="hero-desc"
-           data-ko="바탕화면 어디든 붙여두는 2MB 초경량 Windows 네이티브 포스트잇과 Android 4×2 홈 위젯. 모든 메모는 내 기기에서 종단간 암호화(AES-256-GCM)되어 내 Google Drive로 안전하게 동기화됩니다."
-           data-en="A 2MB native Windows sticky note app paired with an Android 4×2 home screen widget. Every note is locally encrypted with SQLCipher and end-to-end encrypted (AES-256-GCM) before syncing to your private Google Drive.">
+        <p class="hero-desc" data-i18n="hero_desc">
           바탕화면 어디든 붙여두는 2MB 초경량 Windows 네이티브 포스트잇과 Android 4×2 홈 위젯. 모든 메모는 내 기기에서 종단간 암호화(AES-256-GCM)되어 내 Google Drive로 안전하게 동기화됩니다.
         </p>
 
         <div class="hero-cta">
           <a href="#download" class="btn btn-primary" data-release-file="PositiveNote-1.0.0-win64.msi">
-            <span data-ko="⬇ Windows 설치파일 다운로드" data-en="⬇ Download for Windows">⬇ Windows 설치파일 다운로드</span>
+            <span data-i18n="hero_btn_win">⬇ Windows 설치파일 다운로드</span>
           </a>
           <a href="#download" class="btn btn-secondary">
-            <span data-ko="무설치 ZIP · Android 보기" data-en="Portable ZIP &amp; Android">무설치 ZIP · Android 보기</span>
+            <span data-i18n="hero_btn_more">무설치 ZIP · Android 보기</span>
           </a>
         </div>
 
         <div class="hero-meta">
-          <span data-ko="✓ Windows 10/11 (64-bit)" data-en="✓ Windows 10/11 (64-bit)">✓ Windows 10/11 (64-bit)</span>
-          <span data-ko="✓ Android 8.0 이상" data-en="✓ Android 8.0+">✓ Android 8.0 이상</span>
-          <span data-ko="✓ 100% 무료 · Created by Sesimwon" data-en="✓ 100% Free · Created by Sesimwon">✓ 100% 무료 · Created by Sesimwon</span>
+          <span data-i18n="hero_meta_1">✓ Windows 10/11 (64-bit)</span>
+          <span data-i18n="hero_meta_2">✓ Android 8.0 이상</span>
+          <span data-i18n="hero_meta_3">✓ 5개국어 지원 · Created by Sesimwon</span>
         </div>
       </div>
 
@@ -83,10 +86,10 @@
         <div class="desktop-stage">
           <!-- Interactive Sticky Note -->
           <div id="stickyDemo" class="sticky-demo">
-            <div id="stickyHeader" class="sticky-header" title="더블클릭하여 접기/펼치기">
+            <div id="stickyHeader" class="sticky-header">
               <div class="sticky-header-left">
                 <span id="collapseIcon">▾</span>
-                <span data-ko="오늘의 할 일" data-en="Today's Plan">오늘의 할 일</span>
+                <span data-i18n="demo_title">오늘의 할 일</span>
               </div>
               <div class="sticky-header-actions">
                 <div class="swatch-row" aria-label="Sticky Note Colors">
@@ -97,7 +100,7 @@
                 </div>
               </div>
             </div>
-            <div class="sticky-body" contenteditable="true" spellcheck="false">
+            <div class="sticky-body" contenteditable="true" spellcheck="false" data-i18n="demo_body" data-html="true">
               <strong>PositiveNote 체험해보기 ✨</strong><br />
               • 여기서 직접 글자를 입력해 보세요.<br />
               • <mark>형광펜</mark>과 <strong>부분 서식</strong>을 자유롭게!<br />
@@ -105,7 +108,7 @@
               • 위 색상 점을 눌러 테마를 바꿔보세요.
             </div>
             <div class="sticky-footer">
-              <span class="sticky-hint" data-ko="🔒 SQLCipher 암호화됨" data-en="🔒 SQLCipher Encrypted">🔒 SQLCipher 암호화됨</span>
+              <span class="sticky-hint" data-i18n="demo_encrypted">🔒 SQLCipher 암호화됨</span>
               <span>17:25</span>
             </div>
           </div>
@@ -117,12 +120,12 @@
               <span class="widget-plus">+</span>
             </div>
             <div class="widget-item yellow">
-              <strong data-ko="📌 주간 회의 안건" data-en="📌 Weekly Sync">📌 주간 회의 안건</strong>
-              <span data-ko="Google Drive 증분 동기화 완료" data-en="Drive incremental sync done">Google Drive 증분 동기화 완료</span>
+              <strong data-i18n="widget_1_title">📌 주간 회의 안건</strong>
+              <span data-i18n="widget_1_body">Google Drive 증분 동기화 완료</span>
             </div>
             <div class="widget-item mint">
-              <strong data-ko="🛒 장보기 메모" data-en="🛒 Groceries">🛒 장보기 메모</strong>
-              <span data-ko="커피 원두, 우유, 사과, 빵" data-en="Coffee beans, Milk, Apples">커피 원두, 우유, 사과, 빵</span>
+              <strong data-i18n="widget_2_title">🛒 장보기 메모</strong>
+              <span data-i18n="widget_2_body">커피 원두, 우유, 사과, 빵</span>
             </div>
           </div>
         </div>
@@ -135,19 +138,19 @@
     <div class="container trust-grid">
       <div class="trust-item">
         <strong>1.24 MB</strong>
-        <span data-ko="초경량 Windows 설치 파일" data-en="Ultra-light Windows Installer">초경량 Windows 설치 파일</span>
+        <span data-i18n="stat_1">초경량 Windows 설치 파일</span>
       </div>
       <div class="trust-item">
         <strong>~30 MB</strong>
-        <span data-ko="C++/Win32 네이티브 메모리 점유" data-en="Native C++/Win32 RAM Usage">C++/Win32 네이티브 메모리 점유</span>
+        <span data-i18n="stat_2">C++/Win32 네이티브 메모리 점유</span>
       </div>
       <div class="trust-item">
         <strong>AES-256</strong>
-        <span data-ko="로컬 SQLCipher + 클라우드 E2EE" data-en="Local SQLCipher + Cloud E2EE">로컬 SQLCipher + 클라우드 E2EE</span>
+        <span data-i18n="stat_3">로컬 SQLCipher + 클라우드 E2EE</span>
       </div>
       <div class="trust-item">
         <strong>&lt; 0.5s</strong>
-        <span data-ko="변경분만 주고받는 증분 동기화" data-en="Fast Incremental Cloud Sync">변경분만 주고받는 증분 동기화</span>
+        <span data-i18n="stat_4">변경분만 주고받는 증분 동기화</span>
       </div>
     </div>
   </section>
@@ -156,60 +159,46 @@
   <section id="features" class="section">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag" data-ko="핵심 기능" data-en="FEATURES">핵심 기능</span>
-        <h2 data-ko="메모에 꼭 필요한 기능만, 상용 프로그램 수준으로" data-en="Everything You Need in a Sticky Note, Perfected">메모에 꼭 필요한 기능만, 상용 프로그램 수준으로</h2>
-        <p data-ko="무거운 웹 기반 앱 대신 Windows C++/Win32와 Android Kotlin 네이티브로 직접 설계해 즉각적인 반응 속도를 제공합니다." data-en="Built natively with C++/Win32 for Windows and Kotlin for Android—delivering instant startup and effortless responsiveness.">
-          무거운 웹 기반 앱 대신 Windows C++/Win32와 Android Kotlin 네이티브로 직접 설계해 즉각적인 반응 속도를 제공합니다.
-        </p>
+        <span class="section-tag" data-i18n="feat_tag">핵심 기능</span>
+        <h2 data-i18n="feat_h2">메모에 꼭 필요한 기능만, 상용 프로그램 수준으로</h2>
+        <p data-i18n="feat_p">무거운 웹 기반 앱 대신 Windows C++/Win32와 Android Kotlin 네이티브로 직접 설계해 즉각적인 반응 속도를 제공합니다.</p>
       </div>
 
       <div class="features-grid">
         <article class="feature-card">
           <div class="feature-icon">⚡</div>
-          <h3 data-ko="깃털처럼 가벼운 네이티브 속도" data-en="Featherlight Native Speed">깃털처럼 가벼운 네이티브 속도</h3>
-          <p data-ko="Windows 부팅 시 자동 실행되어도 시스템에 부담이 없으며, 수십 개의 포스트잇을 띄워도 작업표시줄을 어지럽히지 않고 트레이로 깔끔하게 관리됩니다." data-en="Starts silently with Windows using minimal RAM. Keep dozens of sticky notes floating on your desktop without cluttering the taskbar.">
-            Windows 부팅 시 자동 실행되어도 시스템에 부담이 없으며, 수십 개의 포스트잇을 띄워도 작업표시줄을 어지럽히지 않고 트레이로 깔끔하게 관리됩니다.
-          </p>
+          <h3 data-i18n="f1_h">깃털처럼 가벼운 네이티브 속도</h3>
+          <p data-i18n="f1_p">Windows 부팅 시 자동 실행되어도 시스템에 부담이 없으며, 수십 개의 포스트잇을 띄워도 작업표시줄을 어지럽히지 않고 트레이로 깔끔하게 관리됩니다.</p>
         </article>
 
         <article class="feature-card">
           <div class="feature-icon">🎨</div>
-          <h3 data-ko="드래그 선택 서식 &amp; 우클릭 툴바" data-en="Rich Selection Formatting">드래그 선택 서식 &amp; 우클릭 툴바</h3>
-          <p data-ko="원하는 단어만 드래그해 마우스 오른쪽 버튼으로 글꼴, 크기, 글자색, 형광펜, 굵게·기울임·밑줄, 체크박스, 현재 시간 삽입까지 한 번에 적용할 수 있습니다." data-en="Select any phrase and right-click to style font, size, text color, highlighters, bold/italic/underline, checkboxes, and timestamps instantly.">
-            원하는 단어만 드래그해 마우스 오른쪽 버튼으로 글꼴, 크기, 글자색, 형광펜, 굵게·기울임·밑줄, 체크박스, 현재 시간 삽입까지 한 번에 적용할 수 있습니다.
-          </p>
+          <h3 data-i18n="f2_h">드래그 선택 서식 &amp; 우클릭 툴바</h3>
+          <p data-i18n="f2_p">원하는 단어만 드래그해 마우스 오른쪽 버튼으로 글꼴, 크기, 글자색, 형광펜, 굵게·기울임·밑줄, 체크박스, 현재 시간 삽입까지 한 번에 적용할 수 있습니다.</p>
         </article>
 
         <article class="feature-card">
           <div class="feature-icon">📌</div>
-          <h3 data-ko="상단 바 더블클릭 접기 &amp; 항상 위" data-en="Roll-Up Collapse &amp; Always-on-Top">상단 바 더블클릭 접기 &amp; 항상 위</h3>
-          <p data-ko="작업 화면이 복잡할 때는 포스트잇 상단 바를 더블클릭해 제목 줄만 남겨 접어두고, 투명도 조절과 항상 위 고정으로 원하는 위치에 배치하세요." data-en="Double-click any sticky note header to roll it up neatly. Adjust window opacity and pin important notes always on top.">
-            작업 화면이 복잡할 때는 포스트잇 상단 바를 더블클릭해 제목 줄만 남겨 접어두고, 투명도 조절과 항상 위 고정으로 원하는 위치에 배치하세요.
-          </p>
+          <h3 data-i18n="f3_h">상단 바 더블클릭 접기 &amp; 항상 위</h3>
+          <p data-i18n="f3_p">작업 화면이 복잡할 때는 포스트잇 상단 바를 더블클릭해 제목 줄만 남겨 접어두고, 투명도 조절과 항상 위 고정으로 원하는 위치에 배치하세요.</p>
         </article>
 
         <article class="feature-card">
           <div class="feature-icon">📱</div>
-          <h3 data-ko="Android 1열 드래그 정렬 &amp; 4×2 위젯" data-en="Android List &amp; 4×2 Home Widget">Android 1열 드래그 정렬 &amp; 4×2 위젯</h3>
-          <p data-ko="스마트폰에서 메모 순서를 드래그로 간편하게 바꿀 수 있으며, 가장 위에 배치한 핵심 메모 2개가 Android 홈 화면 4×2 위젯에 실시간 표시됩니다." data-en="Drag to reorder your notes in a clean 1-column list. Your top 2 priority notes automatically appear on the 4×2 Android home screen widget.">
-            스마트폰에서 메모 순서를 드래그로 간편하게 바꿀 수 있으며, 가장 위에 배치한 핵심 메모 2개가 Android 홈 화면 4×2 위젯에 실시간 표시됩니다.
-          </p>
+          <h3 data-i18n="f4_h">Android 1열 드래그 정렬 &amp; 4×2 위젯</h3>
+          <p data-i18n="f4_p">스마트폰에서 메모 순서를 드래그로 간편하게 바꿀 수 있으며, 가장 위에 배치한 핵심 메모 2개가 Android 홈 화면 4×2 위젯에 실시간 표시됩니다.</p>
         </article>
 
         <article class="feature-card">
           <div class="feature-icon">☁️</div>
-          <h3 data-ko="초고속 증분 Google Drive 동기화" data-en="Incremental Google Drive Sync">초고속 증분 Google Drive 동기화</h3>
-          <p data-ko="메모가 수백 개 쌓여도 매번 전체를 내려받지 않고 변경된 메모만 선별 동기화합니다. 영구 삭제 시 드라이브에서도 깔끔하게 제거됩니다." data-en="Only modified notes are transferred using Drive metadata timestamps—keeping sync fast even with hundreds of notes, with clean delete propagation.">
-            메모가 수백 개 쌓여도 매번 전체를 내려받지 않고 변경된 메모만 선별 동기화합니다. 영구 삭제 시 드라이브에서도 깔끔하게 제거됩니다.
-          </p>
+          <h3 data-i18n="f5_h">초고속 증분 Google Drive 동기화</h3>
+          <p data-i18n="f5_p">메모가 수백 개 쌓여도 매번 전체를 내려받지 않고 변경된 메모만 선별 동기화합니다. 영구 삭제 시 드라이브에서도 깔끔하게 제거됩니다.</p>
         </article>
 
         <article class="feature-card">
-          <div class="feature-icon">🛡️</div>
-          <h3 data-ko="휴지통 · 보관함 &amp; 삭제 확인 보호" data-en="Archive, Trash &amp; Delete Guard">휴지통 · 보관함 &amp; 삭제 확인 보호</h3>
-          <p data-ko="당장 필요 없는 메모는 보관함에 숨겨두고, 삭제 전에는 항상 확인 팝업으로 실수를 방지합니다. 암호화된 .enc 파일로 로컬 백업·복원도 지원합니다." data-en="Archive old notes out of sight, prevent accidental deletion with confirmation prompts, and export/import encrypted .enc local backups anytime.">
-            당장 필요 없는 메모는 보관함에 숨겨두고, 삭제 전에는 항상 확인 팝업으로 실수를 방지합니다. 암호화된 .enc 파일로 로컬 백업·복원도 지원합니다.
-          </p>
+          <div class="feature-icon">🌐</div>
+          <h3 data-i18n="f6_h">글로벌 5개국어 &amp; 삭제 확인 보호</h3>
+          <p data-i18n="f6_p">한국어·영어·일본어·중국어·스페인어를 설정에서 즉시 전환할 수 있으며, 보관함·휴지통·삭제 확인 팝업과 암호화 백업을 지원합니다.</p>
         </article>
       </div>
     </div>
@@ -220,15 +209,15 @@
     <div class="container">
       <div class="security-box">
         <div>
-          <span class="section-tag" style="background:rgba(251,191,36,0.18); color:#fbbf24;" data-ko="ZERO-KNOWLEDGE 보안" data-en="ZERO-KNOWLEDGE SECURITY">ZERO-KNOWLEDGE 보안</span>
-          <h2 data-ko="개발자도, 구글도 읽을 수 없는 종단간 암호화(E2EE)" data-en="End-to-End Encryption That Only You Can Unlock">개발자도, 구글도 읽을 수 없는 종단간 암호화(E2EE)</h2>
-          <p data-ko="PositiveNote는 별도의 개발자 서버를 두지 않습니다. 모든 메모는 내 PC·스마트폰 내부에서 암호화되며, 동기화 시에도 본인 계정의 Google Drive 숨김 앱 폴더(drive.appdata)에만 암호문 형태로 저장됩니다." data-en="PositiveNote runs with zero developer servers. Your notes are encrypted locally on your device and synced as opaque ciphertext inside your private Google Drive appDataFolder.">
+          <span class="section-tag" style="background:rgba(251,191,36,0.18); color:#fbbf24;" data-i18n="sec_tag">ZERO-KNOWLEDGE 보안</span>
+          <h2 data-i18n="sec_h2">개발자도, 구글도 읽을 수 없는 종단간 암호화(E2EE)</h2>
+          <p data-i18n="sec_p" data-html="true">
             PositiveNote는 별도의 개발자 서버를 두지 않습니다. 모든 메모는 내 PC·스마트폰 내부에서 암호화되며, 동기화 시에도 본인 계정의 Google Drive 숨김 앱 폴더(<code>drive.appdata</code>)에만 암호문 형태로 저장됩니다.
           </p>
           <ul class="security-list">
-            <li><span class="check">✓</span><span data-ko="로컬 DB: SQLCipher v4 + Windows DPAPI / Android Keystore 키 보호" data-en="Local Vault: SQLCipher v4 protected by Windows DPAPI &amp; Android Keystore">로컬 DB: SQLCipher v4 + Windows DPAPI / Android Keystore 키 보호</span></li>
-            <li><span class="check">✓</span><span data-ko="클라우드 동기화: PBKDF2-SHA256 (120,000회) + AES-256-GCM 암호화" data-en="Cloud Sync: PBKDF2-SHA256 (120,000 iterations) + AES-256-GCM">클라우드 동기화: PBKDF2-SHA256 (120,000회) + AES-256-GCM 암호화</span></li>
-            <li><span class="check">✓</span><span data-ko="최소 권한 원칙: 내 드라이브의 다른 파일에는 절대 접근하지 않음" data-en="Least Privilege: Never accesses any other files in your Google Drive">최소 권한 원칙: 내 드라이브의 다른 파일에는 절대 접근하지 않음</span></li>
+            <li><span class="check">✓</span><span data-i18n="sec_li1">로컬 DB: SQLCipher v4 + Windows DPAPI / Android Keystore 키 보호</span></li>
+            <li><span class="check">✓</span><span data-i18n="sec_li2">클라우드 동기화: PBKDF2-SHA256 (120,000회) + AES-256-GCM 암호화</span></li>
+            <li><span class="check">✓</span><span data-i18n="sec_li3">최소 권한 원칙: 내 드라이브의 다른 파일에는 절대 접근하지 않음</span></li>
           </ul>
         </div>
 
@@ -236,22 +225,22 @@
           <div class="sec-step">
             <div class="sec-step-badge">1</div>
             <div>
-              <strong data-ko="기기 내부 암호화 저장" data-en="Encrypted Local Storage">기기 내부 암호화 저장</strong>
-              <span data-ko="SQLCipher v4 Vault (Windows · Android)" data-en="SQLCipher v4 Vault (Windows &amp; Android)">SQLCipher v4 Vault (Windows · Android)</span>
+              <strong data-i18n="sec_s1_h">기기 내부 암호화 저장</strong>
+              <span data-i18n="sec_s1_p">SQLCipher v4 Vault (Windows · Android)</span>
             </div>
           </div>
           <div class="sec-step">
             <div class="sec-step-badge">2</div>
             <div>
-              <strong data-ko="동기화 비밀번호로 E2EE 봉인" data-en="E2EE Seal with Sync Passphrase">동기화 비밀번호로 E2EE 봉인</strong>
-              <span data-ko="AES-256-GCM + AAD 무결성 검증 ({uuid}.enc)" data-en="AES-256-GCM + AAD Integrity ({uuid}.enc)">AES-256-GCM + AAD 무결성 검증 ({uuid}.enc)</span>
+              <strong data-i18n="sec_s2_h">동기화 비밀번호로 E2EE 봉인</strong>
+              <span data-i18n="sec_s2_p">AES-256-GCM + AAD 무결성 검증 ({uuid}.enc)</span>
             </div>
           </div>
           <div class="sec-step">
             <div class="sec-step-badge">3</div>
             <div>
-              <strong data-ko="내 Google Drive 전용 숨김 폴더" data-en="Private Google Drive appDataFolder">내 Google Drive 전용 숨김 폴더</strong>
-              <span data-ko="drive.appdata · 변경분만 초고속 증분 동기화" data-en="drive.appdata · Fast Incremental Delta Sync">drive.appdata · 변경분만 초고속 증분 동기화</span>
+              <strong data-i18n="sec_s3_h">내 Google Drive 전용 숨김 폴더</strong>
+              <span data-i18n="sec_s3_p">drive.appdata · 변경분만 초고속 증분 동기화</span>
             </div>
           </div>
         </div>
@@ -263,26 +252,22 @@
   <section id="download" class="section">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag" data-ko="무료 다운로드" data-en="DOWNLOAD">무료 다운로드</span>
-        <h2 data-ko="지금 바로 PositiveNote v1.0.0 시작하기" data-en="Get PositiveNote v1.0.0 Free">지금 바로 PositiveNote v1.0.0 시작하기</h2>
-        <p data-ko="광고, 구독료, 기능 제한 없이 개인 및 업무용으로 자유롭게 사용하실 수 있습니다." data-en="Completely free with no ads, no subscriptions, and no feature paywalls.">
-          광고, 구독료, 기능 제한 없이 개인 및 업무용으로 자유롭게 사용하실 수 있습니다.
-        </p>
+        <span class="section-tag" data-i18n="dl_tag">무료 다운로드</span>
+        <h2 data-i18n="dl_h2">지금 바로 PositiveNote v1.0.0 시작하기</h2>
+        <p data-i18n="dl_p">광고, 구독료, 기능 제한 없이 개인 및 업무용으로 자유롭게 사용하실 수 있습니다.</p>
       </div>
 
       <div class="download-grid">
         <!-- Windows MSI -->
         <div class="download-card featured">
-          <span class="featured-ribbon" data-ko="추천" data-en="RECOMMENDED">추천</span>
+          <span class="featured-ribbon" data-i18n="dl_rec">추천</span>
           <div>
             <h3>Windows Installer (.msi)</h3>
             <div class="download-meta">v1.0.0 · 64-bit · 1.24 MB</div>
-            <p data-ko="가장 간편한 정식 설치 버전입니다. 시작 메뉴 등록 및 Windows 부팅 시 자동 실행이 기본 설정됩니다." data-en="Standard Windows installer with Start Menu shortcut and automatic launch at Windows startup.">
-              가장 간편한 정식 설치 버전입니다. 시작 메뉴 등록 및 Windows 부팅 시 자동 실행이 기본 설정됩니다.
-            </p>
+            <p data-i18n="dl_msi_p">가장 간편한 정식 설치 버전입니다. 시작 메뉴 등록 및 Windows 부팅 시 자동 실행이 기본 설정됩니다.</p>
           </div>
           <a href="#" class="btn btn-primary" data-release-file="PositiveNote-1.0.0-win64.msi">
-            <span data-ko="⬇ Windows 설치파일 (.msi)" data-en="⬇ Download Installer (.msi)">⬇ Windows 설치파일 (.msi)</span>
+            <span data-i18n="dl_msi_btn">⬇ Windows 설치파일 (.msi)</span>
           </a>
         </div>
 
@@ -291,12 +276,10 @@
           <div>
             <h3>Windows Portable (.zip)</h3>
             <div class="download-meta">v1.0.0 · 64-bit · 1.11 MB</div>
-            <p data-ko="설치 과정 없이 압축만 풀면 바로 실행되는 무설치 포터블 버전입니다. USB나 회사 PC에서 간편하게 사용하세요." data-en="No installation required. Simply extract the ZIP archive and run PositiveNote.exe immediately.">
-              설치 과정 없이 압축만 풀면 바로 실행되는 무설치 포터블 버전입니다. USB나 회사 PC에서 간편하게 사용하세요.
-            </p>
+            <p data-i18n="dl_zip_p">설치 과정 없이 압축만 풀면 바로 실행되는 무설치 포터블 버전입니다. USB나 회사 PC에서 간편하게 사용하세요.</p>
           </div>
           <a href="#" class="btn btn-secondary" data-release-file="PositiveNote-1.0.0-win64-portable.zip">
-            <span data-ko="⬇ 무설치 포터블 (.zip)" data-en="⬇ Download Portable (.zip)">⬇ 무설치 포터블 (.zip)</span>
+            <span data-i18n="dl_zip_btn">⬇ 무설치 포터블 (.zip)</span>
           </a>
         </div>
 
@@ -305,20 +288,18 @@
           <div>
             <h3>Android App (.apk)</h3>
             <div class="download-meta">v1.0.0 · Android 8.0+ · 22.6 MB</div>
-            <p data-ko="드래그 순서 정렬, 4×2 홈 화면 위젯, Windows와 동일한 E2EE Google Drive 동기화를 지원하는 네이티브 앱입니다." data-en="Native Kotlin app with drag-to-reorder notes, 4×2 home screen widget, and full E2EE Google Drive sync.">
-              드래그 순서 정렬, 4×2 홈 화면 위젯, Windows와 동일한 E2EE Google Drive 동기화를 지원하는 네이티브 앱입니다.
-            </p>
+            <p data-i18n="dl_apk_p">드래그 순서 정렬, 4×2 홈 화면 위젯, 5개국어 지원 및 Windows와 동일한 E2EE Google Drive 동기화를 제공합니다.</p>
           </div>
           <a href="#" class="btn btn-dark" data-release-file="PositiveNote-1.0.0-release.apk">
-            <span data-ko="⬇ Android 앱 (.apk)" data-en="⬇ Download Android (.apk)">⬇ Android 앱 (.apk)</span>
+            <span data-i18n="dl_apk_btn">⬇ Android 앱 (.apk)</span>
           </a>
         </div>
       </div>
 
       <p class="download-note">
-        <span data-ko="전체 릴리즈 목록 및 버전 히스토리는 " data-en="View all releases and checksums on ">전체 릴리즈 목록 및 버전 히스토리는 </span>
-        <a href="#" data-releases-page style="text-decoration:underline; font-weight:700; color:var(--accent-hover);" data-ko="GitHub Releases 페이지" data-en="GitHub Releases">GitHub Releases 페이지</a>
-        <span data-ko="에서 확인하실 수 있습니다." data-en=".">에서 확인하실 수 있습니다.</span>
+        <span data-i18n="dl_note_pre">전체 릴리즈 목록 및 버전 히스토리는 </span>
+        <a href="#" data-releases-page style="text-decoration:underline; font-weight:700; color:var(--accent-hover);" data-i18n="dl_note_link">GitHub Releases 페이지</a>
+        <span data-i18n="dl_note_post">에서 확인하실 수 있습니다.</span>
       </p>
     </div>
   </section>
@@ -328,50 +309,42 @@
     <div class="container">
       <div class="section-header">
         <span class="section-tag">FAQ</span>
-        <h2 data-ko="자주 묻는 질문" data-en="Frequently Asked Questions">자주 묻는 질문</h2>
+        <h2 data-i18n="faq_h2">자주 묻는 질문</h2>
       </div>
 
       <div class="faq-list">
         <details class="faq-item" open>
-          <summary data-ko="Google Drive 동기화를 하면 내 구글 드라이브 폴더가 지저분해지나요?" data-en="Will Google Drive sync clutter my Drive folders?">
-            Google Drive 동기화를 하면 내 구글 드라이브 폴더가 지저분해지나요?
-          </summary>
-          <div class="faq-answer" data-ko="아니요. PositiveNote는 Google Drive의 앱 전용 숨김 공간(appDataFolder)만 사용하므로 사용자님의 일반 드라이브 화면에는 파일이 노출되지 않으며, 다른 파일에도 일절 접근하지 않습니다." data-en="No. PositiveNote uses only the hidden Google Drive appDataFolder, so your main Drive view stays completely clean and untouched.">
-            아니요. PositiveNote는 Google Drive의 앱 전용 숨김 공간(<code>appDataFolder</code>)만 사용하므로 사용자님의 일반 드라이브 화면에는 파일이 노출되지 않으며, 다른 파일에도 일절 접근하지 않습니다.
+          <summary data-i18n="faq1_q">Google Drive 동기화를 하면 내 구글 드라이브 폴더가 지저분해지나요?</summary>
+          <div class="faq-answer" data-i18n="faq1_a">
+            아니요. PositiveNote는 Google Drive의 앱 전용 숨김 공간(appDataFolder)만 사용하므로 사용자님의 일반 드라이브 화면에는 파일이 노출되지 않으며, 다른 파일에도 일절 접근하지 않습니다.
           </div>
         </details>
 
         <details class="faq-item">
-          <summary data-ko="동기화 비밀번호를 잊어버리면 어떻게 되나요?" data-en="What happens if I forget my sync passphrase?">
-            동기화 비밀번호를 잊어버리면 어떻게 되나요?
-          </summary>
-          <div class="faq-answer" data-ko="종단간 암호화(E2EE) 방식이므로 개발자도 비밀번호를 알거나 복구할 수 없습니다. 다만 기존 기기에 로컬 메모가 남아 있다면 설정에서 새 비밀번호를 지정해 다시 동기화할 수 있습니다." data-en="Because PositiveNote uses true end-to-end encryption, even the developer cannot recover your passphrase. If your notes are still on an existing device, you can set a new passphrase and re-sync.">
+          <summary data-i18n="faq2_q">동기화 비밀번호를 잊어버리면 어떻게 되나요?</summary>
+          <div class="faq-answer" data-i18n="faq2_a">
             종단간 암호화(E2EE) 방식이므로 개발자도 비밀번호를 알거나 복구할 수 없습니다. 다만 기존 기기에 로컬 메모가 남아 있다면 설정에서 새 비밀번호를 지정해 다시 동기화할 수 있습니다.
           </div>
         </details>
 
         <details class="faq-item">
-          <summary data-ko="Windows 설치 시 SmartScreen 경고가 뜨는 이유는 무엇인가요?" data-en="Why does Windows SmartScreen show a warning on first install?">
-            Windows 설치 시 SmartScreen 경고가 뜨는 이유는 무엇인가요?
-          </summary>
-          <div class="faq-answer" data-ko="개인 개발자(Sesimwon)가 무료로 배포하는 신규 프로그램은 Microsoft EV 코드 서명 인증서가 없을 때 SmartScreen 안내가 표시될 수 있습니다. '추가 정보' → '실행'을 눌러 안전하게 설치하실 수 있습니다." data-en="Newly published freeware without an expensive EV code-signing certificate may trigger a Windows SmartScreen notice. Click 'More info' → 'Run anyway' to proceed safely.">
+          <summary data-i18n="faq3_q">Windows 설치 시 SmartScreen 경고가 뜨는 이유는 무엇인가요?</summary>
+          <div class="faq-answer" data-i18n="faq3_a">
             개인 개발자(Sesimwon)가 무료로 배포하는 신규 프로그램은 Microsoft EV 코드 서명 인증서가 없을 때 SmartScreen 안내가 표시될 수 있습니다. '추가 정보' → '실행'을 눌러 안전하게 설치하실 수 있습니다.
           </div>
         </details>
 
         <details class="faq-item">
-          <summary data-ko="Windows에서 메모 글자 크기를 빠르게 조절하는 단축키가 있나요?" data-en="Are there keyboard shortcuts for resizing text on Windows?">
-            Windows에서 메모 글자 크기를 빠르게 조절하는 단축키가 있나요?
-          </summary>
-          <div class="faq-answer" data-ko="네! 원하는 텍스트를 선택한 뒤 Ctrl + Shift + > (크게) / Ctrl + Shift + < (작게), 또는 Ctrl + ] / Ctrl + [ 로 즉시 글자 크기를 조절할 수 있습니다." data-en="Yes! Select text and press Ctrl + Shift + > / Ctrl + Shift + < (or Ctrl + ] / Ctrl + [) to increase or decrease font size immediately.">
-            네! 원하는 텍스트를 선택한 뒤 <code>Ctrl + Shift + &gt;</code> (크게) / <code>Ctrl + Shift + &lt;</code> (작게), 또는 <code>Ctrl + ]</code> / <code>Ctrl + [</code> 로 즉시 글자 크기를 조절할 수 있습니다.
+          <summary data-i18n="faq4_q">Windows에서 메모 글자 크기를 빠르게 조절하는 단축키가 있나요?</summary>
+          <div class="faq-answer" data-i18n="faq4_a">
+            네! 원하는 텍스트를 선택한 뒤 Ctrl + Shift + &gt; (크게) / Ctrl + Shift + &lt; (작게), 또는 Ctrl + ] / Ctrl + [ 로 즉시 글자 크기를 조절할 수 있습니다.
           </div>
         </details>
       </div>
     </div>
   </section>
 
-  <!-- Footer -->
+  <!-- Footer (with bottom Language Selector for Mobile & Desktop) -->
   <footer class="footer">
     <div class="container footer-inner">
       <div>
@@ -379,11 +352,20 @@
         <span style="font-size:0.82rem;">© 2026 Sesimwon. All rights reserved.</span>
       </div>
       <div class="footer-links">
-        <a href="#features" data-ko="주요 기능" data-en="Features">주요 기능</a>
-        <a href="#download" data-ko="다운로드" data-en="Download">다운로드</a>
-        <a href="privacy.html" data-ko="개인정보 처리방침" data-en="Privacy Policy">개인정보 처리방침</a>
+        <a href="#features" data-i18n="nav_features">주요 기능</a>
+        <a href="#download" data-i18n="nav_download">다운로드</a>
+        <a href="privacy.html" data-i18n="nav_privacy">개인정보 처리방침</a>
         <a href="#" data-releases-page>GitHub Releases</a>
-        <a href="mailto:rbaseballmanager@gmail.com" data-ko="문의하기" data-en="Contact">문의하기</a>
+        <a href="mailto:rbaseballmanager@gmail.com" data-i18n="footer_contact">문의하기</a>
+      </div>
+      <div class="footer-lang-wrap">
+        <select class="lang-select" aria-label="Language">
+          <option value="ko">🌐 한국어</option>
+          <option value="en">🌐 English</option>
+          <option value="ja">🌐 日本語</option>
+          <option value="zh">🌐 简体中文</option>
+          <option value="es">🌐 Español</option>
+        </select>
       </div>
     </div>
   </footer>
