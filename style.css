@@ -150,7 +150,7 @@ img {
   outline: none;
 }
 
-.nav-dl-mobile {
+.btn.nav-dl-mobile {
   display: none;
 }
 
@@ -930,10 +930,10 @@ img {
   .lang-desktop {
     display: none;
   }
-  .nav-dl-desktop {
+  .btn.nav-dl-desktop {
     display: none;
   }
-  .nav-dl-mobile {
+  .btn.nav-dl-mobile {
     display: inline-flex;
     padding: 7px 14px;
     font-size: 0.84rem;
